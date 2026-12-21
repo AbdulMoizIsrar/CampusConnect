@@ -1,0 +1,8 @@
+[
+ {"id":"night-sky","title":"Night sky walk","category":"Science","date":"08 Jan","time":"6:30 pm","venue":"Sports ground","description":"Find Orion and the winter triangle on a guided walk. Bring a warm jacket and a small flashlight. Telescopes will be shared in groups of four."},
+ {"id":"print-lab","title":"Block printing lab","category":"Arts","date":"11 Jan","time":"2:00 pm","venue":"Design studio","description":"Sketch a repeating pattern, cut it into a soft printing block and make a two-colour art print. Paper, ink and tools are provided."},
+ {"id":"web-jam","title":"Frontend jam","category":"Tech","date":"14 Jan","time":"10:00 am","venue":"Computer lab 3","description":"Pair up to build a responsive landing page in ninety minutes. Bring your laptop and a charger. Beginners can join a guided table."},
+ {"id":"open-mic","title":"Poetry open mic","category":"Arts","date":"18 Jan","time":"4:00 pm","venue":"Student centre","description":"Read an original poem in English or Urdu, or join the audience. Sign up at the door for a three-minute slot."},
+ {"id":"robotics","title":"Robotics showcase","category":"Tech","date":"21 Jan","time":"11:30 am","venue":"Engineering hall","description":"Watch student teams test line-following robots and compare sensor designs. The last half hour is reserved for questions and demonstrations."},
+ {"id":"bird-walk","title":"Campus bird count","category":"Science","date":"25 Jan","time":"8:00 am","venue":"Main gate","description":"Walk the campus with the nature club and record bird sightings. Bring binoculars if you have them. Printed identification guides will be available."}
+]

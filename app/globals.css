@@ -1,0 +1,43 @@
+*{box-sizing:border-box}
+body{margin:auto;padding:0 5%;max-width:1280px;background:#fcfbf6;color:#182e2c;font:16px/1.5 Arial,sans-serif;display:flex;flex-direction:column;min-height:100vh}
+header,footer,nav,.brand,.filters{display:flex;align-items:center;gap:24px}
+header,footer{justify-content:space-between;padding:22px 0}
+footer{border-top:1px solid #ccd3cb;font-size:14px;flex-wrap:wrap;gap:8px}
+.brand{font-size:22px;font-weight:800;letter-spacing:-1px;gap:8px}
+.brand b{font-size:32px;color:#176c57;line-height:1}
+a{color:inherit;text-decoration:none}
+nav a:hover,article a{text-decoration:underline;text-underline-offset:5px}
+main{flex:1;padding:16px 0 40px}
+.hero,article{position:relative;overflow:hidden;border-radius:24px;padding:clamp(26px,4vw,58px)}
+.hero{background:#123f36;color:#fffdf4;isolation:isolate}
+.art{position:absolute;right:5%;top:50%;line-height:1;transform:translateY(-50%) rotate(12deg);font-size:clamp(290px,39vw,480px);color:#e3fc87;z-index:-1}
+h1,h2,h3{letter-spacing:-.045em;line-height:1.04}
+h1{font-size:clamp(40px,5.4vw,72px);margin:18px 0 28px}
+h2{font-size:30px;margin:32px 0 18px}
+h3{font-size:26px;margin:28px 0 20px}
+small{letter-spacing:1.5px;font-size:12px;text-transform:uppercase;font-weight:bold}
+.button,button,input{display:inline-block;border-radius:30px;padding:12px 19px;font:inherit;border:1px solid #bac5bd;background:white;color:inherit}
+button,.button{cursor:pointer;font-weight:bold}
+.button{background:#e3fc87;color:#123f36;border:0}
+button[aria-pressed=true],button:hover{background:#123f36;color:white}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.Science{background:#dcefe5}
+.Arts{background:#ffdfcb}
+.Tech{background:#e6e1fc}
+.card{padding:24px;border-radius:18px}
+.card:hover{outline:2px solid currentColor}
+.card span{float:right;font-size:22px;line-height:1}
+.card div{font-size:14px;margin-top:4px}
+.filters{gap:8px;flex-wrap:wrap}
+input{flex:1;min-width:210px}
+article p{max-width:60ch;font-size:19px;line-height:1.65}
+@media(max-width:760px){
+.grid{grid-template-columns:1fr}
+header{flex-wrap:wrap;gap:12px}
+.art{font-size:205px;right:-84px;top:34%}
+.hero h1{font-size:clamp(32px,8vw,46px)}
+.hero small{font-size:10px}
+input{flex-basis:100%}
+button{padding:9px 12px;font-size:14px}
+}
+@media(max-width:390px){.art{display:none}}
